@@ -4,38 +4,31 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
-        - 'acj/freebsd-firecracker-action@v0.10.3'
+        - 'acj/freebsd-firecracker-action@v0.13.2'
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@stable'
-        - 'swatinem/rust-cache@v2.7.8'
+        - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/freebsd-bindings.yml':
-        - 'acj/freebsd-firecracker-action@v0.10.1'
+        - 'acj/freebsd-firecracker-action@v0.13.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
 dependencies:
-    'acj/freebsd-firecracker-action@v0.10.1':
-        ref: 'v0.10.1'
-        commit: 'sha1-da029f050a7a2535fce96385727cf3d5768bd8bf'
+    'acj/freebsd-firecracker-action@v0.13.2':
+        ref: 'v0.13.2'
+        commit: 'sha1-afb51c2f1d9377a59eadb298ecc25ad70f4f1b22'
         owner_id: 27923
         repo_id: 739935368
         uses:
-            - 'actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955'
-    'acj/freebsd-firecracker-action@v0.10.3':
-        ref: 'v0.10.3'
-        commit: 'sha1-53cfec625fd81cfb34160e6d9ec19c9d9baa8adf'
-        owner_id: 27923
-        repo_id: 739935368
-        uses:
-            - 'actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955'
+            - 'actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955':
-        ref: 'v4.3.0'
-        commit: 'sha1-08eba0b27e820071cde6df949e0beb9ba4906955'
+    'actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0':
+        ref: 'v7.0.0'
+        commit: 'sha1-9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
         owner_id: 44036562
         repo_id: 197814629
     'actions/checkout@v7.0.1':
@@ -53,8 +46,8 @@ dependencies:
         commit: 'sha1-e3de266d830a87de7ef0d2a8fd0427848d6e58f1'
         owner_id: 1940490
         repo_id: 260749683
-    'swatinem/rust-cache@v2.7.8':
-        ref: 'v2.7.8'
-        commit: 'sha1-9d47c6ad4b02e050fd481d890b2ea34778fd09d6'
+    'swatinem/rust-cache@v2.9.3':
+        ref: 'v2.9.3'
+        commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
