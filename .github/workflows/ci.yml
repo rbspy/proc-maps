@@ -14,9 +14,9 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v7
+      uses: actions/checkout@v7.0.1
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@984d158d699777abbaa79de23de3134e60c187fa # stable branch
+      uses: dtolnay/rust-toolchain@stable
     - name: Run cargo fmt
       run: |
         cargo fmt --all -- --check
@@ -61,14 +61,14 @@ jobs:
           target: x86_64-pc-windows-msvc
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v7
+      uses: actions/checkout@v7.0.1
     - name: Install Rust
-      uses: dtolnay/rust-toolchain@984d158d699777abbaa79de23de3134e60c187fa # stable branch
+      uses: dtolnay/rust-toolchain@stable
     - name: Install Rust toolchain target
       run: |
         rustup target add ${{ matrix.target }}
     - name: Cargo Cache
-      uses: actions/cache@v6
+      uses: actions/cache@v6.1.0
       with:
         path: |
           ~/.cargo/registry
@@ -92,16 +92,16 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - name: Install Rust
-        uses: dtolnay/rust-toolchain@984d158d699777abbaa79de23de3134e60c187fa # stable branch
+        uses: dtolnay/rust-toolchain@stable
 
       - uses: Swatinem/rust-cache@v2.7.8
 
       - name: Cache cross binary
         id: cache-cross
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: |
             ~/.cargo/bin/cross
@@ -118,7 +118,7 @@ jobs:
           cross --version
 
       - name: Cargo Cache
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: |
             ~/.cargo/registry

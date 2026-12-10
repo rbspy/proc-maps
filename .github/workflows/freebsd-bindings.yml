@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Launch Firecracker VM
         uses: acj/freebsd-firecracker-action@v0.10.1
@@ -43,7 +43,7 @@ jobs:
               artifacts/freebsd-bindings/bindings.rs
 
       - name: Upload bindings artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: freebsd-bindings
           path: artifacts/freebsd-bindings/bindings.rs
