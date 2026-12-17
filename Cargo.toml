@@ -8,12 +8,12 @@ repository = "https://github.com/rbspy/proc-maps"
 edition="2021"
 
 [dependencies]
-libc = "0.2.186"
+libc = "0.2.191"
 
 [target.'cfg(target_os="macos")'.dependencies]
-anyhow = "1.0.103"
-mach2 = "0.6.0"
-libproc = "0.14.11"
+anyhow = "1.0.105"
+mach2 = "0.8.1"
+libproc = "0.15.0"
 
 [target.'cfg(windows)'.dependencies]
 winapi = {version = "0.3", features = ["psapi", "processthreadsapi", "handleapi", "impl-default", "dbghelp", "memoryapi", "sysinfoapi"]}
@@ -22,7 +22,7 @@ winapi = {version = "0.3", features = ["psapi", "processthreadsapi", "handleapi"
 winapi = {version = "0.3", features = ["libloaderapi"]}
 
 [target.'cfg(target_os="freebsd")'.build-dependencies]
-bindgen = { version = "0.72.1", optional = true }
+bindgen = { version = "0.73.2", optional = true }
 
 [features]
 default = ["generate-bindings"]
